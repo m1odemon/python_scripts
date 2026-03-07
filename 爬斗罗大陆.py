@@ -14,5 +14,5 @@ while True:
         for i in info:
             f.write(i+'\n')
     t+=1
-    if t>92050:
+    if t>92040:
         break
